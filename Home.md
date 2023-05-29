@@ -1,6 +1,6 @@
 # Introduction
 
-Financial AI trained on value investing philosophy. This is a collab project.
+Financial AI trained on value investing philosophy. Collab project.
 
 ## Investing philosophy
 
